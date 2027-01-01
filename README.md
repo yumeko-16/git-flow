@@ -6,4 +6,4 @@ Test operation of git-flow.
 
 ## Version
 
-4.3.8
+4.3.9
